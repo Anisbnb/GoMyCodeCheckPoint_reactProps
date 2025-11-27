@@ -1,24 +1,18 @@
-import logo from './logo.svg';
 import './App.css';
+import PlayersList from './PlayersList';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+    <main className="app-wrapper">
+      <section className="hero">
+        <h1>Cartes des joueurs</h1>
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Une galerie express pour suivre nos stars favorites, leurs clubs, leurs numéros fétiches
+          et quelques détails clés.
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+      </section>
+      <PlayersList />
+    </main>
   );
 }
 
